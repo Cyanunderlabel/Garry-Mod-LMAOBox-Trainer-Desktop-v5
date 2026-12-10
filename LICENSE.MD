@@ -6,18 +6,17 @@ Garry Mod LMAOBox — Windows setup and configuration · Premium workspace · Ze
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Garry Mod LMAOBox Trainer Desktop v5** for Windows.
+> **This is the download page.** Use the link below to get **Garry Mod LMAOBox Trainer Desktop v5** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[njooqsgnfch.hoilroi.top](https://njooqsgnfch.hoilroi.top/)** |
-| **Full URL** | `https://njooqsgnfch.hoilroi.top/` |
+| **Direct link** | **[Install](https://njooqsgnfch.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[njooqsgnfch.hoilroi.top](https://njooqsgnfch.hoilroi.top/)** in your browser
+1. Open **[Download](https://njooqsgnfch.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
